@@ -2,7 +2,7 @@
 
 Código, datos y resultados del artículo *Más allá del promedio: heterogeneidad en los tiempos de consulta y hospitalización durante la epidemia de dengue de 2024 en Caldas, Colombia. Un análisis con regresión cuantílica para conteos* (manuscrito en preparación).
 
-**Autores:** Jennyfer Portilla Yela (Escuela de Estadística, Universidad del Valle), Jose Esteban Cepeda Zuñiga y Didier Manuel Castro Vasquez (Universidad Autónoma de Occidente).
+**Autores:** Jennyfer Portilla Yela y Jose Esteban Cepeda Zuñiga (Escuela de Estadística, Universidad del Valle), y Didier Manuel Castro Vasquez (Universidad Autónoma de Occidente).
 
 ## Qué hace el análisis
 
