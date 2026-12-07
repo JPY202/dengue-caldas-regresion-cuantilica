@@ -4,6 +4,9 @@
 # (1) tiempo inicio de síntomas -> consulta y
 # (2) tiempo inicio de síntomas -> hospitalización (solo hospitalizados)
 #
+# Autores: Jennyfer Portilla Yela, Jose Esteban Cepeda Zuñiga,
+#          Didier Manuel Castro Vasquez
+#
 # Datos: Correa, C. (2026). Dengue Surveillance Data from Caldas, Colombia,
 #        2015-2024. Mendeley Data, v2. doi:10.17632/7wx8bkpsft.2 (CC BY 4.0)
 #        Fuente original: SIVIGILA, Instituto Nacional de Salud.
