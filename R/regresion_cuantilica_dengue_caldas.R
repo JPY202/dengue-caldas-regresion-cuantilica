@@ -333,7 +333,8 @@ for (cfg in list(list("deterioro", dh, "t_det", f_det), list("consulta", dc, "t_
     # Wald: H0 beta_tau iguales en todos los tau, con covarianza bootstrap de las diferencias
     D <- b$bs[j, -1, ] - matrix(b$bs[j, 1, ], nrow = length(taus_g) - 1, ncol = dim(b$bs)[3], byrow = TRUE)
     d <- b$est[j, -1] - b$est[j, 1]
-    W <- as.numeric(t(d) %*% solve(cov(t(D)), d))
+    # ginv coincide con solve cuando la covarianza es invertible y evita que el script se detenga con pocas réplicas
+    W <- as.numeric(t(d) %*% MASS::ginv(cov(t(D))) %*% d)
     igualdad[[length(igualdad) + 1]] <- data.frame(respuesta = cfg[[1]], termino = j, W = W, gl = length(d),
                                                    p = pchisq(W, length(d), lower.tail = FALSE))
   }
