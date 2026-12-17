@@ -3,9 +3,9 @@
 # Paso 0. Depuración de los registros de 2024
 # Autores: Jennyfer Portilla Yela, Jose Esteban Cepeda Zuñiga y Didier Manuel Castro Vasquez
 #
-# La base de Mendeley (Correa, 2026) coincide registro por registro con los
+# La base de Mendeley (Correa, 2026) coincide en el número de registros por año con los
 # microdatos nacionales de SIVIGILA (eventos 210 y 220, Caldas como departamento
-# de procedencia) en 2015-2023, pero en 2024 trae 4.828 registros frente a 2.668.
+# de procedencia) en 2015-2023, salvo 2018 (49 frente a 47), pero en 2024 trae 4.828 registros frente a 2.668.
 # Este paso conserva de 2024 solo los registros de Mendeley que tienen pareja en
 # la base nacional, emparejando uno a uno por edad (años), sexo, mes de inicio de
 # síntomas, días hasta la consulta y hospitalización.
