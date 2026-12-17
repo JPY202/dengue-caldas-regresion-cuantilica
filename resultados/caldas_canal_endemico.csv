@@ -1,85 +1,85 @@
-unidad,mes,q1,mediana,q3,obs_2024,zona_2024
-Caldas,1,6.0,9.0,70.0,155,epidemia
-Caldas,2,6.0,8.0,52.0,190,epidemia
-Caldas,3,6.0,17.0,37.0,315,epidemia
-Caldas,4,7.0,19.0,32.0,568,epidemia
-Caldas,5,10.0,19.0,65.0,581,epidemia
-Caldas,6,5.0,19.0,76.0,509,epidemia
-Caldas,7,13.0,21.0,71.0,648,epidemia
-Caldas,8,7.0,26.0,41.0,590,epidemia
-Caldas,9,6.0,16.0,28.0,512,epidemia
-Caldas,10,11.0,15.0,24.0,358,epidemia
-Caldas,11,8.0,11.0,32.0,247,epidemia
-Caldas,12,6.0,8.0,30.0,151,epidemia
-Alto Occidente,1,0.0,1.0,2.0,4,epidemia
-Alto Occidente,2,0.0,0.0,2.0,2,alerta
-Alto Occidente,3,1.0,1.0,3.0,4,epidemia
-Alto Occidente,4,0.0,1.0,2.0,28,epidemia
-Alto Occidente,5,0.0,2.0,6.0,35,epidemia
-Alto Occidente,6,0.0,0.0,5.0,80,epidemia
-Alto Occidente,7,0.0,0.0,13.0,195,epidemia
-Alto Occidente,8,0.0,1.0,3.0,310,epidemia
-Alto Occidente,9,0.0,0.0,3.0,283,epidemia
-Alto Occidente,10,1.0,1.0,2.0,146,epidemia
-Alto Occidente,11,0.0,1.0,1.0,75,epidemia
-Alto Occidente,12,0.0,0.0,1.0,28,epidemia
-Alto Oriente,1,0.0,0.0,2.0,5,epidemia
-Alto Oriente,2,0.0,0.0,1.0,2,epidemia
-Alto Oriente,3,0.0,0.0,1.0,3,epidemia
-Alto Oriente,4,0.0,0.0,0.0,3,epidemia
-Alto Oriente,5,0.0,0.0,2.0,5,epidemia
-Alto Oriente,6,0.0,1.0,3.0,6,epidemia
-Alto Oriente,7,0.0,0.0,1.0,7,epidemia
-Alto Oriente,8,0.0,0.0,1.0,2,epidemia
-Alto Oriente,9,0.0,0.0,1.0,5,epidemia
-Alto Oriente,10,0.0,0.0,1.0,8,epidemia
-Alto Oriente,11,0.0,0.0,1.0,2,epidemia
-Alto Oriente,12,0.0,0.0,0.0,1,epidemia
-Bajo Occidente,1,0.0,0.0,4.0,11,epidemia
-Bajo Occidente,2,0.0,1.0,5.0,26,epidemia
-Bajo Occidente,3,0.0,1.0,8.0,52,epidemia
-Bajo Occidente,4,0.0,2.0,9.0,183,epidemia
-Bajo Occidente,5,0.0,1.0,7.0,113,epidemia
-Bajo Occidente,6,0.0,0.0,9.0,71,epidemia
-Bajo Occidente,7,0.0,2.0,9.0,117,epidemia
-Bajo Occidente,8,0.0,3.0,7.0,75,epidemia
-Bajo Occidente,9,0.0,1.0,3.0,58,epidemia
-Bajo Occidente,10,0.0,0.0,3.0,48,epidemia
-Bajo Occidente,11,0.0,0.0,2.0,38,epidemia
-Bajo Occidente,12,1.0,1.0,2.0,27,epidemia
-Centro Sur,1,1.0,1.0,6.0,18,epidemia
-Centro Sur,2,0.0,3.0,14.0,35,epidemia
-Centro Sur,3,1.0,3.0,8.0,104,epidemia
-Centro Sur,4,1.0,4.0,11.0,160,epidemia
-Centro Sur,5,1.0,2.0,21.0,169,epidemia
-Centro Sur,6,1.0,2.0,10.0,148,epidemia
-Centro Sur,7,1.0,2.0,7.0,144,epidemia
-Centro Sur,8,1.0,1.0,7.0,96,epidemia
-Centro Sur,9,0.0,1.0,7.0,94,epidemia
-Centro Sur,10,1.0,2.0,6.0,64,epidemia
-Centro Sur,11,1.0,1.0,3.0,45,epidemia
-Centro Sur,12,1.0,2.0,5.0,21,epidemia
-Magdalena Caldense,1,3.0,6.0,27.0,116,epidemia
-Magdalena Caldense,2,4.0,5.0,13.0,100,epidemia
-Magdalena Caldense,3,3.0,4.0,13.0,53,epidemia
-Magdalena Caldense,4,3.0,4.0,14.0,70,epidemia
-Magdalena Caldense,5,6.0,7.0,18.0,102,epidemia
-Magdalena Caldense,6,3.0,5.0,18.0,87,epidemia
-Magdalena Caldense,7,4.0,6.0,19.0,103,epidemia
-Magdalena Caldense,8,2.0,4.0,23.0,43,epidemia
-Magdalena Caldense,9,2.0,3.0,15.0,35,epidemia
-Magdalena Caldense,10,1.0,3.0,18.0,56,epidemia
-Magdalena Caldense,11,2.0,8.0,12.0,77,epidemia
-Magdalena Caldense,12,2.0,5.0,16.0,66,epidemia
-Norte,1,0.0,0.0,2.0,1,alerta
-Norte,2,0.0,0.0,2.0,25,epidemia
-Norte,3,0.0,0.0,0.0,99,epidemia
-Norte,4,0.0,0.0,1.0,124,epidemia
-Norte,5,0.0,0.0,1.0,157,epidemia
-Norte,6,0.0,0.0,0.0,117,epidemia
-Norte,7,0.0,1.0,1.0,82,epidemia
-Norte,8,0.0,1.0,1.0,64,epidemia
-Norte,9,0.0,0.0,1.0,37,epidemia
-Norte,10,0.0,0.0,1.0,36,epidemia
-Norte,11,0.0,0.0,0.0,10,epidemia
-Norte,12,0.0,0.0,0.0,8,epidemia
+"m","q1","mediana","q3","obs_2024","unidad"
+1,6,9,70,64,"Caldas"
+2,6,8,52,73,"Caldas"
+3,6,17,37,154,"Caldas"
+4,7,19,32,312,"Caldas"
+5,10,19,65,341,"Caldas"
+6,5,19,76,290,"Caldas"
+7,13,21,71,361,"Caldas"
+8,7,26,41,352,"Caldas"
+9,6,16,28,339,"Caldas"
+10,11,15,24,192,"Caldas"
+11,8,11,32,105,"Caldas"
+12,6,8,30,65,"Caldas"
+1,0,1,2,2,"Alto Occidente"
+2,0,0,2,0,"Alto Occidente"
+3,1,1,3,3,"Alto Occidente"
+4,0,1,2,14,"Alto Occidente"
+5,0,2,6,14,"Alto Occidente"
+6,0,0,5,33,"Alto Occidente"
+7,0,0,13,119,"Alto Occidente"
+8,0,1,3,196,"Alto Occidente"
+9,0,0,3,214,"Alto Occidente"
+10,1,1,2,91,"Alto Occidente"
+11,0,1,1,46,"Alto Occidente"
+12,0,0,1,21,"Alto Occidente"
+1,0,0,2,2,"Alto Oriente"
+2,0,0,1,0,"Alto Oriente"
+3,0,0,1,0,"Alto Oriente"
+4,0,0,0,2,"Alto Oriente"
+5,0,0,2,2,"Alto Oriente"
+6,0,1,3,0,"Alto Oriente"
+7,0,0,1,3,"Alto Oriente"
+8,0,0,1,0,"Alto Oriente"
+9,0,0,1,1,"Alto Oriente"
+10,0,0,1,5,"Alto Oriente"
+11,0,0,1,1,"Alto Oriente"
+12,0,0,0,1,"Alto Oriente"
+1,0,0,4,5,"Bajo Occidente"
+2,0,1,5,12,"Bajo Occidente"
+3,0,1,8,22,"Bajo Occidente"
+4,0,2,9,101,"Bajo Occidente"
+5,0,1,7,65,"Bajo Occidente"
+6,0,0,9,46,"Bajo Occidente"
+7,0,2,9,87,"Bajo Occidente"
+8,0,3,7,55,"Bajo Occidente"
+9,0,1,3,42,"Bajo Occidente"
+10,0,0,3,26,"Bajo Occidente"
+11,0,0,2,19,"Bajo Occidente"
+12,1,1,2,19,"Bajo Occidente"
+1,1,1,6,3,"Centro Sur"
+2,0,3,14,15,"Centro Sur"
+3,1,3,8,49,"Centro Sur"
+4,1,4,11,81,"Centro Sur"
+5,1,2,21,74,"Centro Sur"
+6,1,2,10,72,"Centro Sur"
+7,1,2,7,62,"Centro Sur"
+8,1,1,7,38,"Centro Sur"
+9,0,1,7,33,"Centro Sur"
+10,1,2,6,27,"Centro Sur"
+11,1,1,3,14,"Centro Sur"
+12,1,2,5,6,"Centro Sur"
+1,3,6,27,52,"Magdalena Caldense"
+2,4,5,13,24,"Magdalena Caldense"
+3,3,4,13,17,"Magdalena Caldense"
+4,3,4,14,18,"Magdalena Caldense"
+5,6,7,18,45,"Magdalena Caldense"
+6,3,5,18,36,"Magdalena Caldense"
+7,4,6,19,28,"Magdalena Caldense"
+8,2,4,23,11,"Magdalena Caldense"
+9,2,3,15,16,"Magdalena Caldense"
+10,1,3,18,18,"Magdalena Caldense"
+11,2,8,12,20,"Magdalena Caldense"
+12,2,5,16,15,"Magdalena Caldense"
+1,0,0,2,0,"Norte"
+2,0,0,2,22,"Norte"
+3,0,0,0,63,"Norte"
+4,0,0,1,96,"Norte"
+5,0,0,1,141,"Norte"
+6,0,0,0,103,"Norte"
+7,0,1,1,62,"Norte"
+8,0,1,1,52,"Norte"
+9,0,0,1,33,"Norte"
+10,0,0,1,25,"Norte"
+11,0,0,0,5,"Norte"
+12,0,0,0,3,"Norte"

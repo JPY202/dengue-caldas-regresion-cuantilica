@@ -1,5 +1,5 @@
-area2,periodo,casos,persona_anios,tasa
-Cabecera,2015-2023,2238,6802464.0,32.9
-Cabecera,2024,3306,802717.0,411.85
-Centro poblado y rural disperso,2015-2023,1208,2316964.0,52.14
-Centro poblado y rural disperso,2024,1522,247409.0,615.18
+"area2","periodo","casos","persona_anios","tasa"
+"Cabecera","2015-2023",2238,6802464,32.8998433508799
+"Cabecera","2024",1895,802717,236.073236271314
+"Centro poblado y rural disperso","2015-2023",1208,2316964,52.1371933271298
+"Centro poblado y rural disperso","2024",755,247409,305.162706287968

@@ -1,145 +1,145 @@
-"respuesta","modelo","termino","tau","razon","li","ls"
-"consulta","Regresión cuantílica","periodo2024",0.5,1.07703930652875,1.02615975415439,1.12556750878834
-"consulta","Regresión cuantílica","subregionMagdalena Caldense",0.5,0.865694534766776,0.828539618549114,0.903653661858599
-"consulta","Regresión cuantílica","subregionNorte",0.5,0.726713358729586,0.652035408278982,0.771958737486737
-"consulta","Regresión cuantílica","edad_gAdulto mayor",0.5,0.97443836683459,0.909917160925167,1.03734641861267
-"consulta","Regresión cuantílica","indigena",0.5,1.45032132319479,1.27021840591472,1.59214327201221
-"consulta","Regresión cuantílica","alarma",0.5,1.24820759928172,1.19697178985034,1.29225919362085
-"consulta","Regresión cuantílica","periodo2024",0.75,1.04845894555936,1.01293040332741,1.08769112781002
-"consulta","Regresión cuantílica","subregionMagdalena Caldense",0.75,0.861962256759987,0.824873864752328,0.903830678021015
-"consulta","Regresión cuantílica","subregionNorte",0.75,0.745574934023511,0.692150777807585,0.805248034410091
-"consulta","Regresión cuantílica","edad_gAdulto mayor",0.75,1.09810163026012,1.02971804404386,1.16198391861029
-"consulta","Regresión cuantílica","indigena",0.75,1.27335739560723,1.15081537833264,1.43200126039609
-"consulta","Regresión cuantílica","alarma",0.75,1.15181496658306,1.11390117115481,1.19850160715023
-"consulta","Regresión cuantílica","periodo2024",0.9,1.01740796570339,0.972315373409487,1.07026821560988
-"consulta","Regresión cuantílica","subregionMagdalena Caldense",0.9,0.860655012107925,0.805171106523636,0.910579550478916
-"consulta","Regresión cuantílica","subregionNorte",0.9,0.784658719868181,0.717011085780865,0.839826163348065
-"consulta","Regresión cuantílica","edad_gAdulto mayor",0.9,1.16305769689858,1.08683710682286,1.24925106321322
-"consulta","Regresión cuantílica","indigena",0.9,1.34333166855262,1.1058706938215,1.94262415186959
-"consulta","Regresión cuantílica","alarma",0.9,1.04357487874763,0.990423097925994,1.09248102937642
-"consulta","Regresión cuantílica","periodo2024",0.95,0.991627052730778,0.930564055078062,1.04049127992393
-"consulta","Regresión cuantílica","subregionMagdalena Caldense",0.95,0.789936963295839,0.694249562492195,0.862669942306741
-"consulta","Regresión cuantílica","subregionNorte",0.95,0.732608868004496,0.634488148984556,0.826015680462716
-"consulta","Regresión cuantílica","edad_gAdulto mayor",0.95,1.16210342546889,1.05504004609614,1.26560053739602
-"consulta","Regresión cuantílica","indigena",0.95,1.88676408648316,1.2893286662912,2.97868281627454
-"consulta","Regresión cuantílica","alarma",0.95,0.954996085368773,0.901813045142725,1.02237158747418
-"deterioro","Regresión cuantílica","periodo2024",0.5,0.98839613277981,0.948287825714174,1.02805673395305
-"deterioro","Regresión cuantílica","subregionMagdalena Caldense",0.5,0.885478855388051,0.841861247203947,0.92536062474537
-"deterioro","Regresión cuantílica","subregionNorte",0.5,0.951536817227906,0.845567912133193,1.05309494251668
-"deterioro","Regresión cuantílica","edad_gAdulto mayor",0.5,0.996074037956309,0.91491353341748,1.08801794193282
-"deterioro","Regresión cuantílica","indigena",0.5,1.06785674151503,0.843176044643638,1.20540671174167
-"deterioro","Regresión cuantílica","alarma",0.5,1.15067020088477,1.08428286158422,1.22512242497718
-"deterioro","Regresión cuantílica","periodo2024",0.75,1.0300283376597,0.989000828178064,1.07336145395124
-"deterioro","Regresión cuantílica","subregionMagdalena Caldense",0.75,0.899236751215764,0.853958771890662,0.933785078462949
-"deterioro","Regresión cuantílica","subregionNorte",0.75,0.99744865911049,0.865752966744031,1.1029068829843
-"deterioro","Regresión cuantílica","edad_gAdulto mayor",0.75,1.0879439023038,1.02603418330266,1.1650387452948
-"deterioro","Regresión cuantílica","indigena",0.75,1.08085152813785,0.95284747476547,1.23758629576572
-"deterioro","Regresión cuantílica","alarma",0.75,1.10592840584135,1.0433832783483,1.15978297110162
-"deterioro","Regresión cuantílica","periodo2024",0.9,1.05394490416886,0.997956516115116,1.12879009690021
-"deterioro","Regresión cuantílica","subregionMagdalena Caldense",0.9,0.915572518759905,0.856353937433464,0.986270599091069
-"deterioro","Regresión cuantílica","subregionNorte",0.9,1.01890895341365,0.894473347785883,1.13242410523027
-"deterioro","Regresión cuantílica","edad_gAdulto mayor",0.9,1.10183886755547,1.00921192572913,1.20209711435287
-"deterioro","Regresión cuantílica","indigena",0.9,1.6172832165081,0.950692652302009,2.00652461058393
-"deterioro","Regresión cuantílica","alarma",0.9,1.0320475457036,0.974420328818266,1.10172513303554
-"deterioro","Regresión cuantílica","periodo2024",0.95,1.11360110407783,1.0273098200494,1.20972154550494
-"deterioro","Regresión cuantílica","subregionMagdalena Caldense",0.95,0.906752630054646,0.752816192648805,0.989307457141895
-"deterioro","Regresión cuantílica","subregionNorte",0.95,0.923527999294268,0.739071007280152,1.28377518009675
-"deterioro","Regresión cuantílica","edad_gAdulto mayor",0.95,1.14384090681281,0.925041796272787,1.32722051967442
-"deterioro","Regresión cuantílica","indigena",0.95,1.60289333014781,0.947160424028581,2.34108617801277
-"deterioro","Regresión cuantílica","alarma",0.95,1.01293482002758,0.909836508266929,1.11590793001858
-"consulta","GAMLSS NBI constante","periodo2024",0.5,0.946957854950504,NA,NA
-"consulta","GAMLSS NBI constante","periodo2024",0.75,0.948880234140095,NA,NA
-"consulta","GAMLSS NBI constante","periodo2024",0.9,0.950674510289482,NA,NA
-"consulta","GAMLSS NBI constante","periodo2024",0.95,0.948618774326991,NA,NA
-"consulta","GAMLSS NBI constante","indigena",0.5,1.53530821868217,NA,NA
-"consulta","GAMLSS NBI constante","indigena",0.75,1.51198528792955,NA,NA
-"consulta","GAMLSS NBI constante","indigena",0.9,1.49337627091728,NA,NA
-"consulta","GAMLSS NBI constante","indigena",0.95,1.48230546621665,NA,NA
-"consulta","GAMLSS NBI constante","edad_gAdulto mayor",0.5,1.03168712605225,NA,NA
-"consulta","GAMLSS NBI constante","edad_gAdulto mayor",0.75,1.02934176416592,NA,NA
-"consulta","GAMLSS NBI constante","edad_gAdulto mayor",0.9,1.03149165966873,NA,NA
-"consulta","GAMLSS NBI constante","edad_gAdulto mayor",0.95,1.02761832084117,NA,NA
-"consulta","GAMLSS NBI constante","alarma",0.5,1.08903077101104,NA,NA
-"consulta","GAMLSS NBI constante","alarma",0.75,1.08593751265366,NA,NA
-"consulta","GAMLSS NBI constante","alarma",0.9,1.08098409281957,NA,NA
-"consulta","GAMLSS NBI constante","alarma",0.95,1.08055747316043,NA,NA
-"consulta","GAMLSS NBI constante","subregionMagdalena Caldense",0.5,0.814000569907832,NA,NA
-"consulta","GAMLSS NBI constante","subregionMagdalena Caldense",0.75,0.825844476572154,NA,NA
-"consulta","GAMLSS NBI constante","subregionMagdalena Caldense",0.9,0.832230918796715,NA,NA
-"consulta","GAMLSS NBI constante","subregionMagdalena Caldense",0.95,0.834692071270599,NA,NA
-"consulta","GAMLSS NBI constante","subregionNorte",0.5,0.796182965856245,NA,NA
-"consulta","GAMLSS NBI constante","subregionNorte",0.75,0.807583200271068,NA,NA
-"consulta","GAMLSS NBI constante","subregionNorte",0.9,0.814082156446926,NA,NA
-"consulta","GAMLSS NBI constante","subregionNorte",0.95,0.817218891635932,NA,NA
-"consulta","GAMLSS SICHEL modelada","periodo2024",0.5,1.05686297015828,NA,NA
-"consulta","GAMLSS SICHEL modelada","periodo2024",0.75,1.0507233630671,NA,NA
-"consulta","GAMLSS SICHEL modelada","periodo2024",0.9,1.0473969384559,NA,NA
-"consulta","GAMLSS SICHEL modelada","periodo2024",0.95,1.05165833933586,NA,NA
-"consulta","GAMLSS SICHEL modelada","indigena",0.5,1.48652961720973,NA,NA
-"consulta","GAMLSS SICHEL modelada","indigena",0.75,1.45077328088644,NA,NA
-"consulta","GAMLSS SICHEL modelada","indigena",0.9,1.43975429052168,NA,NA
-"consulta","GAMLSS SICHEL modelada","indigena",0.95,1.44477094625186,NA,NA
-"consulta","GAMLSS SICHEL modelada","edad_gAdulto mayor",0.5,1.04170204937614,NA,NA
-"consulta","GAMLSS SICHEL modelada","edad_gAdulto mayor",0.75,1.03752087524427,NA,NA
-"consulta","GAMLSS SICHEL modelada","edad_gAdulto mayor",0.9,1.03524861058305,NA,NA
-"consulta","GAMLSS SICHEL modelada","edad_gAdulto mayor",0.95,1.0385520635789,NA,NA
-"consulta","GAMLSS SICHEL modelada","alarma",0.5,1.26692840215199,NA,NA
-"consulta","GAMLSS SICHEL modelada","alarma",0.75,1.13724593612245,NA,NA
-"consulta","GAMLSS SICHEL modelada","alarma",0.9,1.01359277604791,NA,NA
-"consulta","GAMLSS SICHEL modelada","alarma",0.95,0.925728144174043,NA,NA
-"consulta","GAMLSS SICHEL modelada","subregionMagdalena Caldense",0.5,0.85941506463743,NA,NA
-"consulta","GAMLSS SICHEL modelada","subregionMagdalena Caldense",0.75,0.863184363258432,NA,NA
-"consulta","GAMLSS SICHEL modelada","subregionMagdalena Caldense",0.9,0.863645724690611,NA,NA
-"consulta","GAMLSS SICHEL modelada","subregionMagdalena Caldense",0.95,0.868283491951599,NA,NA
-"consulta","GAMLSS SICHEL modelada","subregionNorte",0.5,0.735032070835623,NA,NA
-"consulta","GAMLSS SICHEL modelada","subregionNorte",0.75,0.746726279815429,NA,NA
-"consulta","GAMLSS SICHEL modelada","subregionNorte",0.9,0.756065462272453,NA,NA
-"consulta","GAMLSS SICHEL modelada","subregionNorte",0.95,0.759304489689002,NA,NA
-"deterioro","GAMLSS NBI constante","periodo2024",0.5,1.04815417066585,NA,NA
-"deterioro","GAMLSS NBI constante","periodo2024",0.75,1.04370809590047,NA,NA
-"deterioro","GAMLSS NBI constante","periodo2024",0.9,1.03873437129431,NA,NA
-"deterioro","GAMLSS NBI constante","periodo2024",0.95,1.04253748920233,NA,NA
-"deterioro","GAMLSS NBI constante","indigena",0.5,1.18965123966478,NA,NA
-"deterioro","GAMLSS NBI constante","indigena",0.75,1.1775677281737,NA,NA
-"deterioro","GAMLSS NBI constante","indigena",0.9,1.16371875039278,NA,NA
-"deterioro","GAMLSS NBI constante","indigena",0.95,1.16262841403226,NA,NA
-"deterioro","GAMLSS NBI constante","edad_gAdulto mayor",0.5,1.00093823486083,NA,NA
-"deterioro","GAMLSS NBI constante","edad_gAdulto mayor",0.75,1.00087120291834,NA,NA
-"deterioro","GAMLSS NBI constante","edad_gAdulto mayor",0.9,1.00075371273111,NA,NA
-"deterioro","GAMLSS NBI constante","edad_gAdulto mayor",0.95,1.00089043141048,NA,NA
-"deterioro","GAMLSS NBI constante","alarma",0.5,1.12820934774668,NA,NA
-"deterioro","GAMLSS NBI constante","alarma",0.75,1.11926661236,NA,NA
-"deterioro","GAMLSS NBI constante","alarma",0.9,1.11560562103256,NA,NA
-"deterioro","GAMLSS NBI constante","alarma",0.95,1.11176656383097,NA,NA
-"deterioro","GAMLSS NBI constante","subregionMagdalena Caldense",0.5,0.867202506743575,NA,NA
-"deterioro","GAMLSS NBI constante","subregionMagdalena Caldense",0.75,0.876909146057477,NA,NA
-"deterioro","GAMLSS NBI constante","subregionMagdalena Caldense",0.9,0.884242942900512,NA,NA
-"deterioro","GAMLSS NBI constante","subregionMagdalena Caldense",0.95,0.888519768950889,NA,NA
-"deterioro","GAMLSS NBI constante","subregionNorte",0.5,0.901748323525414,NA,NA
-"deterioro","GAMLSS NBI constante","subregionNorte",0.75,0.906488715299906,NA,NA
-"deterioro","GAMLSS NBI constante","subregionNorte",0.9,0.912756283123539,NA,NA
-"deterioro","GAMLSS NBI constante","subregionNorte",0.95,0.9210235224226,NA,NA
-"deterioro","GAMLSS SICHEL modelada","periodo2024",0.5,1.01876061680947,NA,NA
-"deterioro","GAMLSS SICHEL modelada","periodo2024",0.75,1.02602156465318,NA,NA
-"deterioro","GAMLSS SICHEL modelada","periodo2024",0.9,1.03137989679192,NA,NA
-"deterioro","GAMLSS SICHEL modelada","periodo2024",0.95,1.04247961967347,NA,NA
-"deterioro","GAMLSS SICHEL modelada","indigena",0.5,1.13578381274582,NA,NA
-"deterioro","GAMLSS SICHEL modelada","indigena",0.75,1.13674342196217,NA,NA
-"deterioro","GAMLSS SICHEL modelada","indigena",0.9,1.14980640366215,NA,NA
-"deterioro","GAMLSS SICHEL modelada","indigena",0.95,1.16187105826778,NA,NA
-"deterioro","GAMLSS SICHEL modelada","edad_gAdulto mayor",0.5,0.99368610667199,NA,NA
-"deterioro","GAMLSS SICHEL modelada","edad_gAdulto mayor",0.75,0.99936327976085,NA,NA
-"deterioro","GAMLSS SICHEL modelada","edad_gAdulto mayor",0.9,1.00597417067517,NA,NA
-"deterioro","GAMLSS SICHEL modelada","edad_gAdulto mayor",0.95,1.01252052366898,NA,NA
-"deterioro","GAMLSS SICHEL modelada","alarma",0.5,1.15896129291129,NA,NA
-"deterioro","GAMLSS SICHEL modelada","alarma",0.75,1.13332363069438,NA,NA
-"deterioro","GAMLSS SICHEL modelada","alarma",0.9,1.11550683188415,NA,NA
-"deterioro","GAMLSS SICHEL modelada","alarma",0.95,1.10055224180325,NA,NA
-"deterioro","GAMLSS SICHEL modelada","subregionMagdalena Caldense",0.5,0.870049380866942,NA,NA
-"deterioro","GAMLSS SICHEL modelada","subregionMagdalena Caldense",0.75,0.88235676767563,NA,NA
-"deterioro","GAMLSS SICHEL modelada","subregionMagdalena Caldense",0.9,0.886905707318036,NA,NA
-"deterioro","GAMLSS SICHEL modelada","subregionMagdalena Caldense",0.95,0.890427495152938,NA,NA
-"deterioro","GAMLSS SICHEL modelada","subregionNorte",0.5,0.91923599184786,NA,NA
-"deterioro","GAMLSS SICHEL modelada","subregionNorte",0.75,0.909208668940922,NA,NA
-"deterioro","GAMLSS SICHEL modelada","subregionNorte",0.9,0.891405931473389,NA,NA
-"deterioro","GAMLSS SICHEL modelada","subregionNorte",0.95,0.87666213958558,NA,NA
+"respuesta","modelo","termino","tau","razon"
+"consulta","Regresión cuantílica","periodo2024",0.5,1.11410551692698
+"consulta","Regresión cuantílica","subregionMagdalena Caldense",0.5,0.927214596349246
+"consulta","Regresión cuantílica","subregionNorte",0.5,0.730069533108497
+"consulta","Regresión cuantílica","edad_gAdulto mayor",0.5,0.966763819943468
+"consulta","Regresión cuantílica","indigena",0.5,1.50178523740605
+"consulta","Regresión cuantílica","alarma",0.5,1.27513710421488
+"consulta","Regresión cuantílica","periodo2024",0.75,1.06954166508667
+"consulta","Regresión cuantílica","subregionMagdalena Caldense",0.75,0.912243267614371
+"consulta","Regresión cuantílica","subregionNorte",0.75,0.759830924424168
+"consulta","Regresión cuantílica","edad_gAdulto mayor",0.75,1.08371865672371
+"consulta","Regresión cuantílica","indigena",0.75,1.24078235406258
+"consulta","Regresión cuantílica","alarma",0.75,1.15972663870294
+"consulta","Regresión cuantílica","periodo2024",0.9,1.01069135094296
+"consulta","Regresión cuantílica","subregionMagdalena Caldense",0.9,0.88809862795503
+"consulta","Regresión cuantílica","subregionNorte",0.9,0.781120385768163
+"consulta","Regresión cuantílica","edad_gAdulto mayor",0.9,1.15091285238578
+"consulta","Regresión cuantílica","indigena",0.9,1.19649710278759
+"consulta","Regresión cuantílica","alarma",0.9,1.0484662391101
+"consulta","Regresión cuantílica","periodo2024",0.95,0.955776721927287
+"consulta","Regresión cuantílica","subregionMagdalena Caldense",0.95,0.810334417163394
+"consulta","Regresión cuantílica","subregionNorte",0.95,0.729506190284969
+"consulta","Regresión cuantílica","edad_gAdulto mayor",0.95,1.10938825936467
+"consulta","Regresión cuantílica","indigena",0.95,1.48361837504844
+"consulta","Regresión cuantílica","alarma",0.95,0.944446372518776
+"deterioro","Regresión cuantílica","periodo2024",0.5,1.05443422757007
+"deterioro","Regresión cuantílica","subregionMagdalena Caldense",0.5,0.912862691899311
+"deterioro","Regresión cuantílica","subregionNorte",0.5,0.91656263499552
+"deterioro","Regresión cuantílica","edad_gAdulto mayor",0.5,0.991392166485243
+"deterioro","Regresión cuantílica","indigena",0.5,1.02666223863909
+"deterioro","Regresión cuantílica","alarma",0.5,1.15648437348278
+"deterioro","Regresión cuantílica","periodo2024",0.75,1.04868072084018
+"deterioro","Regresión cuantílica","subregionMagdalena Caldense",0.75,0.93864250140719
+"deterioro","Regresión cuantílica","subregionNorte",0.75,0.962055567363164
+"deterioro","Regresión cuantílica","edad_gAdulto mayor",0.75,1.114609030412
+"deterioro","Regresión cuantílica","indigena",0.75,0.991747638453369
+"deterioro","Regresión cuantílica","alarma",0.75,1.09734023527199
+"deterioro","Regresión cuantílica","periodo2024",0.9,1.01699499678425
+"deterioro","Regresión cuantílica","subregionMagdalena Caldense",0.9,0.952922329879132
+"deterioro","Regresión cuantílica","subregionNorte",0.9,1.02083997401438
+"deterioro","Regresión cuantílica","edad_gAdulto mayor",0.9,1.15296734336649
+"deterioro","Regresión cuantílica","indigena",0.9,0.986674528370829
+"deterioro","Regresión cuantílica","alarma",0.9,1.04197399800101
+"deterioro","Regresión cuantílica","periodo2024",0.95,1.09437375689481
+"deterioro","Regresión cuantílica","subregionMagdalena Caldense",0.95,0.914446288246697
+"deterioro","Regresión cuantílica","subregionNorte",0.95,0.906957430455691
+"deterioro","Regresión cuantílica","edad_gAdulto mayor",0.95,1.17457803472955
+"deterioro","Regresión cuantílica","indigena",0.95,0.896396028714371
+"deterioro","Regresión cuantílica","alarma",0.95,1.01253515207173
+"consulta","GAMLSS NBI constante","periodo2024",0.5,0.927609786783804
+"consulta","GAMLSS NBI constante","periodo2024",0.75,0.931357507727482
+"consulta","GAMLSS NBI constante","periodo2024",0.9,0.930367504714721
+"consulta","GAMLSS NBI constante","periodo2024",0.95,0.933387059187342
+"consulta","GAMLSS NBI constante","indigena",0.5,1.45972951267887
+"consulta","GAMLSS NBI constante","indigena",0.75,1.44027338631434
+"consulta","GAMLSS NBI constante","indigena",0.9,1.42202976006689
+"consulta","GAMLSS NBI constante","indigena",0.95,1.41722719831847
+"consulta","GAMLSS NBI constante","edad_gAdulto mayor",0.5,0.996606592453199
+"consulta","GAMLSS NBI constante","edad_gAdulto mayor",0.75,0.996879352621496
+"consulta","GAMLSS NBI constante","edad_gAdulto mayor",0.9,0.996779956096375
+"consulta","GAMLSS NBI constante","edad_gAdulto mayor",0.95,0.996470740918635
+"consulta","GAMLSS NBI constante","alarma",0.5,1.08363238045628
+"consulta","GAMLSS NBI constante","alarma",0.75,1.08239834550821
+"consulta","GAMLSS NBI constante","alarma",0.9,1.07692921276548
+"consulta","GAMLSS NBI constante","alarma",0.95,1.07580859288246
+"consulta","GAMLSS NBI constante","subregionMagdalena Caldense",0.5,0.853278406737292
+"consulta","GAMLSS NBI constante","subregionMagdalena Caldense",0.75,0.859068032810975
+"consulta","GAMLSS NBI constante","subregionMagdalena Caldense",0.9,0.862374075385904
+"consulta","GAMLSS NBI constante","subregionMagdalena Caldense",0.95,0.867720095203088
+"consulta","GAMLSS NBI constante","subregionNorte",0.5,0.828880653718548
+"consulta","GAMLSS NBI constante","subregionNorte",0.75,0.838609522072605
+"consulta","GAMLSS NBI constante","subregionNorte",0.9,0.841279014937677
+"consulta","GAMLSS NBI constante","subregionNorte",0.95,0.845166375192158
+"consulta","GAMLSS SICHEL modelada","periodo2024",0.5,1.0581528419709
+"consulta","GAMLSS SICHEL modelada","periodo2024",0.75,1.05534118480278
+"consulta","GAMLSS SICHEL modelada","periodo2024",0.9,1.05044980384664
+"consulta","GAMLSS SICHEL modelada","periodo2024",0.95,1.05312750380555
+"consulta","GAMLSS SICHEL modelada","indigena",0.5,1.41818512424048
+"consulta","GAMLSS SICHEL modelada","indigena",0.75,1.3906861360349
+"consulta","GAMLSS SICHEL modelada","indigena",0.9,1.38104289959126
+"consulta","GAMLSS SICHEL modelada","indigena",0.95,1.38370795819102
+"consulta","GAMLSS SICHEL modelada","edad_gAdulto mayor",0.5,1.01640713203427
+"consulta","GAMLSS SICHEL modelada","edad_gAdulto mayor",0.75,1.01786120496434
+"consulta","GAMLSS SICHEL modelada","edad_gAdulto mayor",0.9,1.01650713703131
+"consulta","GAMLSS SICHEL modelada","edad_gAdulto mayor",0.95,1.01753698841609
+"consulta","GAMLSS SICHEL modelada","alarma",0.5,1.26755450569945
+"consulta","GAMLSS SICHEL modelada","alarma",0.75,1.14602652080349
+"consulta","GAMLSS SICHEL modelada","alarma",0.9,1.02538893075185
+"consulta","GAMLSS SICHEL modelada","alarma",0.95,0.938905900911835
+"consulta","GAMLSS SICHEL modelada","subregionMagdalena Caldense",0.5,0.903822218675113
+"consulta","GAMLSS SICHEL modelada","subregionMagdalena Caldense",0.75,0.905648525253662
+"consulta","GAMLSS SICHEL modelada","subregionMagdalena Caldense",0.9,0.907080718181715
+"consulta","GAMLSS SICHEL modelada","subregionMagdalena Caldense",0.95,0.906091629549829
+"consulta","GAMLSS SICHEL modelada","subregionNorte",0.5,0.745958583782168
+"consulta","GAMLSS SICHEL modelada","subregionNorte",0.75,0.758077056009196
+"consulta","GAMLSS SICHEL modelada","subregionNorte",0.9,0.767447650176696
+"consulta","GAMLSS SICHEL modelada","subregionNorte",0.95,0.768963699531144
+"deterioro","GAMLSS NBI constante","periodo2024",0.5,1.07467609190612
+"deterioro","GAMLSS NBI constante","periodo2024",0.75,1.07040895082256
+"deterioro","GAMLSS NBI constante","periodo2024",0.9,1.06228167097599
+"deterioro","GAMLSS NBI constante","periodo2024",0.95,1.06378709729881
+"deterioro","GAMLSS NBI constante","indigena",0.5,0.974274359413801
+"deterioro","GAMLSS NBI constante","indigena",0.75,0.974444925169987
+"deterioro","GAMLSS NBI constante","indigena",0.9,0.976291618348452
+"deterioro","GAMLSS NBI constante","indigena",0.95,0.98091109588857
+"deterioro","GAMLSS NBI constante","edad_gAdulto mayor",0.5,0.98812623987587
+"deterioro","GAMLSS NBI constante","edad_gAdulto mayor",0.75,0.988293148362049
+"deterioro","GAMLSS NBI constante","edad_gAdulto mayor",0.9,0.989214719578719
+"deterioro","GAMLSS NBI constante","edad_gAdulto mayor",0.95,0.991334834150499
+"deterioro","GAMLSS NBI constante","alarma",0.5,1.13071544389842
+"deterioro","GAMLSS NBI constante","alarma",0.75,1.11999625544681
+"deterioro","GAMLSS NBI constante","alarma",0.9,1.11246514713603
+"deterioro","GAMLSS NBI constante","alarma",0.95,1.11085134422826
+"deterioro","GAMLSS NBI constante","subregionMagdalena Caldense",0.5,0.912134618346113
+"deterioro","GAMLSS NBI constante","subregionMagdalena Caldense",0.75,0.920579008826206
+"deterioro","GAMLSS NBI constante","subregionMagdalena Caldense",0.9,0.92400492530151
+"deterioro","GAMLSS NBI constante","subregionMagdalena Caldense",0.95,0.926564808280016
+"deterioro","GAMLSS NBI constante","subregionNorte",0.5,0.905276604919791
+"deterioro","GAMLSS NBI constante","subregionNorte",0.75,0.91446857222998
+"deterioro","GAMLSS NBI constante","subregionNorte",0.9,0.91843557610774
+"deterioro","GAMLSS NBI constante","subregionNorte",0.95,0.919245445914044
+"deterioro","GAMLSS PIG constante","periodo2024",0.5,1.07042343825233
+"deterioro","GAMLSS PIG constante","periodo2024",0.75,1.06830829337903
+"deterioro","GAMLSS PIG constante","periodo2024",0.9,1.06079313694654
+"deterioro","GAMLSS PIG constante","periodo2024",0.95,1.05941519184029
+"deterioro","GAMLSS PIG constante","indigena",0.5,0.99351146895829
+"deterioro","GAMLSS PIG constante","indigena",0.75,0.993440986554536
+"deterioro","GAMLSS PIG constante","indigena",0.9,0.993962400369998
+"deterioro","GAMLSS PIG constante","indigena",0.95,0.99524427986065
+"deterioro","GAMLSS PIG constante","edad_gAdulto mayor",0.5,0.983857021264473
+"deterioro","GAMLSS PIG constante","edad_gAdulto mayor",0.75,0.983594542981118
+"deterioro","GAMLSS PIG constante","edad_gAdulto mayor",0.9,0.984831451202132
+"deterioro","GAMLSS PIG constante","edad_gAdulto mayor",0.95,0.988037387286709
+"deterioro","GAMLSS PIG constante","alarma",0.5,1.14034568752206
+"deterioro","GAMLSS PIG constante","alarma",0.75,1.13138225206124
+"deterioro","GAMLSS PIG constante","alarma",0.9,1.12172188492074
+"deterioro","GAMLSS PIG constante","alarma",0.95,1.11893959414311
+"deterioro","GAMLSS PIG constante","subregionMagdalena Caldense",0.5,0.911915786430767
+"deterioro","GAMLSS PIG constante","subregionMagdalena Caldense",0.75,0.922796880758549
+"deterioro","GAMLSS PIG constante","subregionMagdalena Caldense",0.9,0.924838541486776
+"deterioro","GAMLSS PIG constante","subregionMagdalena Caldense",0.95,0.924017826503589
+"deterioro","GAMLSS PIG constante","subregionNorte",0.5,0.903688051572869
+"deterioro","GAMLSS PIG constante","subregionNorte",0.75,0.915278538336458
+"deterioro","GAMLSS PIG constante","subregionNorte",0.9,0.917876496689827
+"deterioro","GAMLSS PIG constante","subregionNorte",0.95,0.914951176164318
